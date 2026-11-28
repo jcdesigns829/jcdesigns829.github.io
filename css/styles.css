@@ -180,6 +180,26 @@ main {
 .prose p { margin: 0 0 1.1em; }
 @media (max-width: 760px) { .about { grid-template-columns: 1fr; } .portrait { max-width: 420px; } }
 
+/* Personal brand feature (About page) */
+.brand-feature {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 28px clamp(32px, 6vw, 80px); align-items: start;
+  margin-top: clamp(56px, 8vw, 104px); padding-top: clamp(32px, 4vw, 48px);
+  border-top: 1px solid var(--line);
+}
+.brand-text { grid-column: 2; grid-row: 1; max-width: 36rem; }
+.brand-text h2 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); }
+.brand-text p:last-child { font-size: 1.1rem; margin: 0; }
+.brand-logo { grid-column: 1; grid-row: 1 / span 2; width: 100%; background: #fff; }
+.brand-colors { grid-column: 2; grid-row: 2; }
+.brand-colors-title { margin: 0 0 14px; font: 600 0.8rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.brand-colors .notes-list li:first-child { padding-top: 14px; border-top: 1px solid var(--line); }
+@media (max-width: 760px) {
+  .brand-feature { grid-template-columns: 1fr; }
+  .brand-text, .brand-logo, .brand-colors { grid-column: 1; grid-row: auto; }
+  .brand-logo { max-width: 420px; }
+}
+
 .button {
   display: inline-block; text-decoration: none; font: 500 0.9rem var(--sans);
   padding: 11px 20px; border: 1px solid var(--ink); color: var(--ink);
