@@ -9,11 +9,13 @@ title: Artwork
 <ul class="sections">
   {% for s in site.data.sections %}
   {% assign count = site.data.work | where: "section", s.name | size %}
+  {% assign first = s.cover | slice: 0 %}
+  {% if first == "/" %}{% assign cover = s.cover %}{% else %}{% assign cover = '/images/work/' | append: s.cover %}{% endif %}
   <li>
     <a class="section-card" href="{{ s.page | relative_url }}">
-      <span class="section-cover"><img src="{{ '/images/work/' | append: s.cover | relative_url }}" alt="" loading="lazy"></span>
+      <span class="section-cover"><img src="{{ cover | relative_url }}" alt="" loading="lazy"></span>
       <span class="section-name">{{ s.name }}</span>
-      <span class="section-count">{{ count }} {% if count == 1 %}piece{% else %}pieces{% endif %}</span>
+      <span class="section-count">{% if s.label %}{{ s.label }}{% else %}{{ count }} {% if count == 1 %}piece{% else %}pieces{% endif %}{% endif %}</span>
     </a>
   </li>
   {% endfor %}
