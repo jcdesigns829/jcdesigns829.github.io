@@ -1,9 +1,5 @@
 # Sections of the Artwork page, in display order. `page` is the section's own page.
-# A case study sets `label` (shown instead of the piece count) and a full `cover` path.
-- name: DAYBREAK
-  page: /daybreak/
-  cover: /daybreak/img/bags.png
-  label: Brand case study
+# Branding projects and case studies live in _data/case_studies.yml instead.
 - name: Senior Thesis
   page: /seniorthesis.html
   cover: hero-emblems-4.jpg

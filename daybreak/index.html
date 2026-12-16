@@ -48,9 +48,21 @@ figcaption{font-size:14px;margin-top:10px;color:rgba(43,27,20,.75)}
 .note p:last-child{margin:0}
 footer{background:var(--navy);color:var(--cream);padding:40px 24px;font-size:14px}
 footer b{color:var(--yellow)}
+.sitenav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px;padding:14px 20px;background:var(--cream);font-size:14px}
+.sitenav a{color:var(--espresso);text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+.sitenav a:hover,.sitenav a[aria-current]{border-bottom-color:currentColor}
+@media (max-width:520px){.sitenav{gap:2px 18px;font-size:13px}}
 </style>
 </head>
 <body>
+<nav class="sitenav" aria-label="Main">
+  <a href="/">Home</a>
+  <a href="/about.html">About Me</a>
+  <a href="/resume.html">Resume</a>
+  <a href="/artwork.html">Artwork</a>
+  <a href="/case-studies.html" aria-current="true">Case Studies</a>
+  <a href="/contact.html">Contact Me</a>
+</nav>
 <header>
   <div class="wrap">
     <p class="kicker">Brand identity case study</p>

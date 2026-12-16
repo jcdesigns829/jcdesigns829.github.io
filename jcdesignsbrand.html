@@ -1,18 +1,11 @@
 ---
-layout: null
-title: JC Designs Brand
-sitemap: false
+layout: default
+title: JC Designs Logo
+main_class: brand-page
 ---
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>JC Designs Brand</title>
-  <meta http-equiv="refresh" content="0; url={{ '/about.html#brand' | relative_url }}">
-  <link rel="canonical" href="{{ '/about.html#brand' | absolute_url }}">
-  <meta name="robots" content="noindex">
-</head>
-<body>
-  <p>The JC Designs brand project now lives on the <a href="{{ '/about.html#brand' | relative_url }}">About page</a>.</p>
-</body>
-</html>
+<header class="page-head">
+  <h1>JC Designs Logo</h1>
+  <p><a href="{{ '/case-studies.html' | relative_url }}">&larr; All case studies</a></p>
+</header>
+
+{% include brand-feature.html %}

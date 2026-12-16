@@ -89,6 +89,14 @@ h1 em { font-style: normal; color: var(--muted); }
   .site-nav { gap: 20px; }
 }
 
+/* Six nav links need more room: tighten up before the mobile menu takes over */
+@media (min-width: 741px) and (max-width: 1100px) {
+  .site-header { column-gap: 14px; }
+  .site-nav { gap: 14px; }
+  .site-nav a { font-size: 0.875rem; white-space: nowrap; }
+  .brand span { display: none; }
+}
+
 @media (max-width: 740px) {
   .nav-toggle {
     display: grid; place-items: center; width: 44px; height: 44px;
@@ -278,3 +286,8 @@ main {
   .section-notes { grid-template-columns: 1fr; }
   .notes-list li { grid-template-columns: 2.5rem minmax(0, 1fr); }
 }
+
+/* Personal brand as its own project page: the page heading replaces the divider */
+.brand-page .brand-feature { margin-top: 0; padding-top: 0; border-top: 0; }
+.section-cover.contain { background: #fff; }
+.section-cover.contain img { object-fit: contain; }

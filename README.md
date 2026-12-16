@@ -11,6 +11,7 @@ Portfolio site for Jack Carlin — built with Jekyll and hosted on GitHub Pages 
 - `images/work/` — artwork; `images/` — logo, portrait, resume
 - `_data/work.yml` — every piece of artwork; **add new pieces here**
 - `_data/sections.yml` — the Artwork page sections and their cover images
+- `_data/case_studies.yml` — the projects on the Case Studies page (`case-studies.html`)
 - `_layouts/default.html`, `_includes/` — shared page shell, header, footer, gallery
 
 ## Adding artwork

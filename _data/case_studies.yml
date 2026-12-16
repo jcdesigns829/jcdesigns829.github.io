@@ -1,0 +1,10 @@
+# Projects on the Case Studies page, in display order.
+- name: DAYBREAK
+  page: /daybreak/
+  cover: /daybreak/img/bags.png
+  label: Brand case study
+- name: JC Designs
+  page: /jcdesignsbrand.html
+  cover: /images/work/jc-designs-logo.jpg
+  label: Personal branding
+  fit: contain

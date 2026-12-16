@@ -1,4 +1,4 @@
-{% assign nav = "Home:/,About Me:/about.html,Resume:/resume.html,Artwork:/artwork.html,Contact Me:/contact.html" | split: "," %}
+{% assign nav = "Home:/,About Me:/about.html,Resume:/resume.html,Artwork:/artwork.html,Case Studies:/case-studies.html,Contact Me:/contact.html" | split: "," %}
 <header class="site-header">
   <a class="brand" href="{{ '/' | relative_url }}" aria-label="Jack Carlin home">
     <img src="{{ '/images/jc-logo.png' | relative_url }}" alt="" width="56" height="56">
@@ -10,7 +10,7 @@
   <nav id="site-nav" class="site-nav" aria-label="Main">
     {% for item in nav %}
       {% assign parts = item | split: ":" %}
-      <a href="{{ parts[1] | relative_url }}"{% if page.url == parts[1] %} aria-current="page"{% endif %}>{{ parts[0] }}</a>
+      <a href="{{ parts[1] | relative_url }}"{% assign current = false %}{% if page.url == parts[1] %}{% assign current = true %}{% endif %}{% if parts[1] == "/case-studies.html" and page.url == "/jcdesignsbrand.html" %}{% assign current = true %}{% endif %}{% if current %} aria-current="page"{% endif %}>{{ parts[0] }}</a>
     {% endfor %}
   </nav>
   <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">

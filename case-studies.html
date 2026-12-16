@@ -1,0 +1,21 @@
+---
+layout: default
+title: Case Studies
+---
+<header class="page-head">
+  <h1>Case Studies</h1>
+</header>
+
+<p class="section-intro">Branding and identity projects, from the first idea through the finished system.</p>
+
+<ul class="sections">
+  {% for s in site.data.case_studies %}
+  <li>
+    <a class="section-card" href="{{ s.page | relative_url }}">
+      <span class="section-cover{% if s.fit == 'contain' %} contain{% endif %}"><img src="{{ s.cover | relative_url }}" alt="" loading="lazy"></span>
+      <span class="section-name">{{ s.name }}</span>
+      <span class="section-count">{{ s.label }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
