@@ -1,0 +1,15 @@
+<ul class="cases">
+  {% for s in site.data.case_studies %}
+  <li>
+    <a class="case" href="{{ s.page | relative_url }}" style="--case-bg: {{ s.bg }}; --case-fg: {{ s.fg }}; --case-text: {{ s.text }}">
+      <span class="case-text">
+        <span class="case-name">{{ s.name }}</span>
+        <span class="case-summary">{{ s.summary }}</span>
+        <span class="case-label">{{ s.label }}</span>
+        <span class="case-go">Read the case study</span>
+      </span>
+      <span class="case-cover{% if s.fit == 'contain' %} contain{% endif %}"><img src="{{ s.cover | relative_url }}" alt="{{ s.alt }}" width="{{ s.w }}" height="{{ s.h }}" loading="lazy"></span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>

@@ -1,48 +1,49 @@
 # Every piece on the site. Images live in images/work/.
 # section must match a name in _data/sections.yml. Order here = display order.
+# w and h are the image size in pixels (rows are laid out from them).
 # featured: true puts a piece on the home page.
 
 # Senior Thesis
-- {title: Hero Emblems I,   section: Senior Thesis, image: hero-emblems-1.jpg, alt: "Expressive black-ground piece mixing Robin, Thor, Green Lantern and Captain America emblems in blue, red and yellow strokes."}
-- {title: Hero Emblems II,  section: Senior Thesis, image: hero-emblems-2.jpg, alt: "Batman and Spider-Man emblems layered with lightning bolts, flames and bright marks on black.", featured: true}
-- {title: Hero Emblems III, section: Senior Thesis, image: hero-emblems-3.jpg, alt: "JC Designs title over a Superman shield with Flash and Spider-Man emblems and colored lines on black."}
-- {title: Hero Emblems IV,  section: Senior Thesis, image: hero-emblems-4.jpg, alt: "Iron Man helmet inside glowing rings with lines of red, orange, blue and teal bursting outward."}
+- {title: Hero Emblems I,   section: Senior Thesis, image: hero-emblems-1.jpg, w: 1152, h: 824, alt: "Expressive black-ground piece mixing Robin, Thor, Green Lantern and Captain America emblems in blue, red and yellow strokes."}
+- {title: Hero Emblems II,  section: Senior Thesis, image: hero-emblems-2.jpg, w: 1800, h: 1276, alt: "Batman and Spider-Man emblems layered with lightning bolts, flames and bright marks on black.", featured: true}
+- {title: Hero Emblems III, section: Senior Thesis, image: hero-emblems-3.jpg, w: 1800, h: 1167, alt: "JC Designs title over a Superman shield with Flash and Spider-Man emblems and colored lines on black."}
+- {title: Hero Emblems IV,  section: Senior Thesis, image: hero-emblems-4.jpg, w: 1800, h: 1289, alt: "Iron Man helmet inside glowing rings with lines of red, orange, blue and teal bursting outward."}
 
 # Graphic Design
-- {title: Supes, section: Graphic Design, image: supes.jpg, alt: "Magazine cover titled SUPES with a superhero in a blue and yellow suit before snowy mountains.", featured: true}
-- {title: Spring Joy Chardonnay, section: Graphic Design, image: spring-joy-chardonnay.jpg, alt: "Wine label design reading Spring Joy Chardonnay 2015 Pine Valley on a dandelion lollipop."}
-- {title: Sour Strips, section: Graphic Design, image: sour-strips.jpg, alt: "Sour Strips candy packaging with a textured rainbow and the words all new rainbow."}
-- {title: Mister Fahrenheit, section: Graphic Design, image: mister-fahrenheit.jpg, alt: "Album cover for Mister Fahrenheit, 200 Degrees, with a rocket and track list on a starry background."}
-- {title: Radial Design, section: Graphic Design, image: radial-design.jpg, alt: "Circular radial composition in black, gold and gray."}
-- {title: The Flash, section: Graphic Design, image: the-flash.jpg, alt: "Magazine spread about The Flash with red text page and photo of the hero in costume."}
+- {title: Supes, section: Graphic Design, image: supes.jpg, w: 1391, h: 1800, alt: "Magazine cover titled SUPES with a superhero in a blue and yellow suit before snowy mountains.", featured: true}
+- {title: Spring Joy Chardonnay, section: Graphic Design, image: spring-joy-chardonnay.jpg, w: 900, h: 1200, alt: "Wine label design reading Spring Joy Chardonnay 2015 Pine Valley on a dandelion lollipop."}
+- {title: Sour Strips, section: Graphic Design, image: sour-strips.jpg, w: 1800, h: 1285, alt: "Sour Strips candy packaging with a textured rainbow and the words all new rainbow."}
+- {title: Mister Fahrenheit, section: Graphic Design, image: mister-fahrenheit.jpg, w: 1800, h: 972, alt: "Album cover for Mister Fahrenheit, 200 Degrees, with a rocket and track list on a starry background."}
+- {title: Radial Design, section: Graphic Design, image: radial-design.jpg, w: 1107, h: 1157, alt: "Circular radial composition in black, gold and gray."}
+- {title: The Flash, section: Graphic Design, image: the-flash.jpg, w: 1800, h: 1165, alt: "Magazine spread about The Flash with red text page and photo of the hero in costume."}
 
 # JC Designs Brand
-- {title: JC Designs Logo, section: JC Designs Brand, image: jc-designs-logo.jpg, alt: "JC Designs logo: a diamond built from blue, teal, red and orange bands around a dark center, with JC in white and Designs in black."}
+- {title: JC Designs Logo, section: JC Designs Brand, image: jc-designs-logo.jpg, w: 1200, h: 1200, alt: "JC Designs logo: a diamond built from blue, teal, red and orange bands around a dark center, with JC in white and Designs in black."}
 
 # Digital Illustration
-- {title: Spring Bunny, section: Digital Illustration, image: spring-bunny.jpg, alt: "Bunny in blue overalls in a grassy field with an Easter basket, flowers and a tree.", featured: true}
-- {title: Three Bears, section: Digital Illustration, image: three-bears.jpg, alt: "Three bears outside a wooden cabin in a forest, with a small blonde girl among the trees."}
-- {title: Walk in the Park, section: Digital Illustration, image: walk-in-the-park.jpg, alt: "Line drawing of a person holding a balloon among flowers and clouds."}
-- {title: Character Lineup, section: Digital Illustration, image: character-lineup.jpg, alt: "Character designs including a green goblin warrior and armored figures with weapons."}
-- {title: Robot Battle, section: Digital Illustration, image: robot-battle.jpg, alt: "Colorful robot scene with lightning bolts between brick towers."}
-- {title: Splatter Cake, section: Digital Illustration, image: splatter-cake.jpg, alt: "Black and white layered cake surrounded by ink splatters."}
-- {title: Party Mouse, section: Digital Illustration, image: party-mouse.jpg, alt: "Mouse character in a clown outfit with a rainbow wig and red shoes."}
+- {title: Spring Bunny, section: Digital Illustration, image: spring-bunny.jpg, w: 1800, h: 1345, alt: "Bunny in blue overalls in a grassy field with an Easter basket, flowers and a tree.", featured: true}
+- {title: Three Bears, section: Digital Illustration, image: three-bears.jpg, w: 1780, h: 1604, alt: "Three bears outside a wooden cabin in a forest, with a small blonde girl among the trees."}
+- {title: Walk in the Park, section: Digital Illustration, image: walk-in-the-park.jpg, w: 1764, h: 1324, alt: "Line drawing of a person holding a balloon among flowers and clouds."}
+- {title: Character Lineup, section: Digital Illustration, image: character-lineup.jpg, w: 1800, h: 1481, alt: "Character designs including a green goblin warrior and armored figures with weapons."}
+- {title: Robot Battle, section: Digital Illustration, image: robot-battle.jpg, w: 1078, h: 1504, alt: "Colorful robot scene with lightning bolts between brick towers."}
+- {title: Splatter Cake, section: Digital Illustration, image: splatter-cake.jpg, w: 1050, h: 776, alt: "Black and white layered cake surrounded by ink splatters."}
+- {title: Party Mouse, section: Digital Illustration, image: party-mouse.jpg, w: 544, h: 834, alt: "Mouse character in a clown outfit with a rainbow wig and red shoes."}
 
 # Digital Painting
-- {title: The New Yorker, section: Digital Painting, image: the-new-yorker.jpg, alt: "Road running between golden canyon walls under a blue sky with outlined white clouds.", featured: true}
-- {title: Self Portrait 1, section: Digital Painting, image: self-portrait-1.jpg, alt: "Painted self portrait against purple and yellow brushstrokes, in a gray patterned shirt."}
-- {title: Self Portrait 2, section: Digital Painting, image: self-portrait-2.jpg, alt: "Painted bearded self portrait framed by green, yellow, purple and blue strokes."}
-- {title: Apple River, section: Digital Painting, image: apple-river.jpg, alt: "Surreal collage landscape with a bare branch, green apples, a textured river and triangular hills."}
+- {title: The New Yorker, section: Digital Painting, image: the-new-yorker.jpg, w: 1398, h: 1800, alt: "Road running between golden canyon walls under a blue sky with outlined white clouds.", featured: true}
+- {title: Self Portrait 1, section: Digital Painting, image: self-portrait-1.jpg, w: 1350, h: 1800, alt: "Painted self portrait against purple and yellow brushstrokes, in a gray patterned shirt."}
+- {title: Self Portrait 2, section: Digital Painting, image: self-portrait-2.jpg, w: 1350, h: 1800, alt: "Painted bearded self portrait framed by green, yellow, purple and blue strokes."}
+- {title: Apple River, section: Digital Painting, image: apple-river.jpg, w: 1800, h: 1391, alt: "Surreal collage landscape with a bare branch, green apples, a textured river and triangular hills."}
 
 # Traditional Painting
-- {title: Living Room, section: Traditional Painting, image: living-room.jpg, alt: "Loose painting of a blue couch beneath a window framed by red curtains."}
-- {title: Open Road, section: Traditional Painting, image: open-road.jpg, alt: "Painting of a road with a yellow center line leading toward clouds."}
-- {title: Spool, section: Traditional Painting, image: spool.jpg, alt: "Painting of an orange spool-like object on a mottled background."}
-- {title: Abstract, section: Traditional Painting, image: abstract.jpg, alt: "Abstract painting with red, yellow, blue and black shapes."}
-- {title: Draped Form, section: Traditional Painting, image: draped-form.jpg, alt: "Painting of a draped purple-gray form on a blue ground."}
-- {title: Glass Jar, section: Traditional Painting, image: glass-jar.jpg, alt: "Painting of a clear glass jar on a red background."}
+- {title: Living Room, section: Traditional Painting, image: living-room.jpg, w: 1431, h: 1800, alt: "Loose painting of a blue couch beneath a window framed by red curtains."}
+- {title: Open Road, section: Traditional Painting, image: open-road.jpg, w: 1350, h: 1800, alt: "Painting of a road with a yellow center line leading toward clouds."}
+- {title: Spool, section: Traditional Painting, image: spool.jpg, w: 1350, h: 1800, alt: "Painting of an orange spool-like object on a mottled background."}
+- {title: Abstract, section: Traditional Painting, image: abstract.jpg, w: 1800, h: 1350, alt: "Abstract painting with red, yellow, blue and black shapes."}
+- {title: Draped Form, section: Traditional Painting, image: draped-form.jpg, w: 1350, h: 1800, alt: "Painting of a draped purple-gray form on a blue ground."}
+- {title: Glass Jar, section: Traditional Painting, image: glass-jar.jpg, w: 1350, h: 1800, alt: "Painting of a clear glass jar on a red background."}
 
 # Animation
-- {title: Character Turnaround, section: Animation, image: character-turnaround.gif, alt: "Animated line drawing of a cartoon character turning in place."}
-- {title: Box Animation, section: Animation, image: box-animation.gif, alt: "Animation of a gray box in a room corner with a red object on top."}
-- {title: Bouncing Ball, section: Animation, image: bouncing-ball.gif, alt: "Classic bouncing ball animation exercise."}
+- {title: Character Turnaround, section: Animation, image: character-turnaround.gif, w: 1920, h: 1080, alt: "Animated line drawing of a cartoon character turning in place."}
+- {title: Box Animation, section: Animation, image: box-animation.gif, w: 1920, h: 1080, alt: "Animation of a gray box in a room corner with a red object on top."}
+- {title: Bouncing Ball, section: Animation, image: bouncing-ball.gif, w: 1920, h: 1080, alt: "Classic bouncing ball animation exercise."}

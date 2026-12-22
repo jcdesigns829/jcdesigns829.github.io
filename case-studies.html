@@ -1,21 +1,12 @@
 ---
 layout: default
 title: Case Studies
+description: Brand and identity case studies by Jack Carlin, from the brief to the finished system.
 ---
 <header class="page-head">
-  <h1>Case Studies</h1>
+  <h1>Case studies</h1>
 </header>
 
-<p class="section-intro">Branding and identity projects, from the first idea through the finished system.</p>
+<p class="section-intro">Professional brand and identity work, from the brief to the finished system. Each project says who the client was, and whether they were real or fictional.</p>
 
-<ul class="sections">
-  {% for s in site.data.case_studies %}
-  <li>
-    <a class="section-card" href="{{ s.page | relative_url }}">
-      <span class="section-cover{% if s.fit == 'contain' %} contain{% endif %}"><img src="{{ s.cover | relative_url }}" alt="" loading="lazy"></span>
-      <span class="section-name">{{ s.name }}</span>
-      <span class="section-count">{{ s.label }}</span>
-    </a>
-  </li>
-  {% endfor %}
-</ul>
+{% include case-list.html %}

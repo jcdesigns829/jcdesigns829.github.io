@@ -1,0 +1,39 @@
+/* DAYBREAK case study. Everything is scoped to .daybreak so it cannot leak into the site. */
+.daybreak{   --navy:#2E318D; --yellow:#FDF251; --orange:#ED8543; --cream:#F5F0E6; --espresso:#2B1B14; --plate:#FFFFFF;   --display:"Poppins", "Helvetica Neue", Arial, sans-serif;   --body:"Poppins", "Helvetica Neue", Arial, sans-serif;   color-scheme: light;}
+.daybreak{margin:0;background:var(--cream);color:var(--espresso);font-family:var(--body);font-size:17px;line-height:1.65}
+.daybreak img{max-width:100%;display:block}
+.daybreak .db-head{background:var(--navy);color:var(--cream);padding:72px 24px 64px}
+.daybreak .wrap{max-width:1080px;margin:0 auto}
+.daybreak .text{max-width:680px}
+.daybreak .kicker{font-size:13px;font-weight:600;color:var(--yellow);margin:0 0 18px}
+.daybreak h1{font-family:var(--display);font-weight:700;font-size:clamp(44px,8vw,88px);line-height:1;margin:0 0 20px;color:var(--yellow);text-wrap:balance}
+.daybreak .db-head .lede{font-size:20px;line-height:1.5;margin:0;max-width:620px}
+.daybreak .facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin:40px 0 0;padding:24px 0 0;border-top:2px solid rgba(245,240,230,.25);list-style:none}
+.daybreak .facts li{font-size:14px}
+.daybreak .facts b{display:block;font-size:14px;color:var(--yellow);font-weight:600}
+.daybreak .db-main{padding:0 24px 96px}
+.daybreak section{padding-top:72px}
+.daybreak h2{font-family:var(--display);font-size:clamp(28px,4vw,40px);line-height:1.15;color:var(--navy);margin:0 0 16px;text-wrap:balance}
+.daybreak h2 span{display:block;font-size:13px;color:var(--espresso);font-weight:600;margin-bottom:10px}
+.daybreak p{margin:0 0 16px}
+.daybreak ul.points{margin:0 0 16px;padding-left:20px}
+.daybreak ul.points li{margin-bottom:8px}
+.daybreak figure{margin:32px 0 0}
+.daybreak figure img{width:100%;border-radius:14px;background:var(--plate)}
+.daybreak figure.framed img{border:2px solid rgba(43,27,20,.12)}
+.daybreak figcaption{font-size:14px;margin-top:10px;color:rgba(43,27,20,.75)}
+.daybreak .two{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+@media (max-width:700px){.daybreak .two{grid-template-columns:1fr}}
+.daybreak .swatches{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0;padding:0;list-style:none}
+.daybreak .swatches li{flex:1 1 150px;border-radius:12px;padding:16px;font-size:13px;font-weight:600;min-height:96px;display:flex;flex-direction:column;justify-content:flex-end;border:2px solid rgba(43,27,20,.10)}
+.daybreak .swatches code{font-family:inherit;font-weight:500;font-variant-numeric:tabular-nums}
+.daybreak .note{background:var(--yellow);color:var(--navy);border-radius:14px;padding:24px 28px;margin-top:32px;max-width:680px}
+.daybreak .note h3{margin:0 0 8px;font-size:18px}
+.daybreak .note p:last-child{margin:0}
+.daybreak .db-foot{background:var(--navy);color:var(--cream);padding:40px 24px;font-size:14px}
+.daybreak .db-foot b{color:var(--yellow)}
+.daybreak h1,.daybreak h2{letter-spacing:-.02em;font-stretch:normal}
+.daybreak a{color:inherit}
+.daybreak .db-foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px}
+.daybreak .db-lead{margin:0;background:#CFC6B8}
+.daybreak .db-lead img{max-width:1600px;margin:0 auto;border-radius:0}

@@ -6,6 +6,8 @@ title: Artwork
   <h1>Artwork</h1>
 </header>
 
+<p class="section-intro">Creative and personal work: my senior thesis, class and self-directed design, illustration, painting and animation. Brand projects are in <a href="{{ '/case-studies.html' | relative_url }}">Case Studies</a>.</p>
+
 <ul class="sections">
   {% for s in site.data.sections %}
   {% assign count = site.data.work | where: "section", s.name | size %}

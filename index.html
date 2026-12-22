@@ -1,13 +1,42 @@
 ---
 layout: default
-title: Jack Carlin — Graphic Designer
+title: Jack Carlin, Graphic Designer
+main_class: home
 ---
-<section class="intro">
-  <p class="eyebrow">Digital Media</p>
-  <h1>Jack Carlin is a graphic designer from Larchmont, New York, <em>making the move into UI/UX design.</em></h1>
-  <p class="intro-links"><a href="{{ '/artwork.html' | relative_url }}">See the artwork</a> <a href="{{ '/contact.html' | relative_url }}">Get in touch</a></p>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Jack Carlin, graphic designer</h1>
+    <p>I work in branding, packaging and print. I'm based in Larchmont, New York, and I'm moving into UI/UX design.</p>
+    <p class="hero-links"><a class="button solid" href="{{ '/case-studies.html' | relative_url }}">See case studies</a> <a class="button" href="{{ '/resume.html' | relative_url }}">View resume</a></p>
+  </div>
+  <a class="hero-mark" href="{{ '/seniorthesis.html' | relative_url }}" aria-label="See Hero Emblems, my senior thesis">
+    <svg viewBox="-71 -71 142 142" aria-hidden="true">
+      <defs><clipPath id="window"><circle r="37"/></clipPath></defs>
+      <image href="{{ '/images/work/hero-emblems-4.jpg' | relative_url }}" x="-56" y="-40" width="112" height="80" preserveAspectRatio="xMidYMid slice" clip-path="url(#window)"/>
+      <g class="turn"><g transform="rotate(45)">
+        <rect class="band band-blue" x="-50" y="-50" width="25.2" height="100" fill="#5FB3F9"/>
+        <rect class="band band-teal" x="-25" y="-50" width="75" height="25.2" fill="#5CC8AE"/>
+        <rect class="band band-orange" x="25" y="-25" width="25" height="50.2" fill="#FF7D27"/>
+        <rect class="band band-red" x="-25" y="25" width="75" height="25" fill="#FF2745"/>
+      </g></g>
+    </svg>
+  </a>
 </section>
 
-{% include gallery.html featured=true %}
+<section class="home-section" aria-labelledby="home-cases">
+  <h2 id="home-cases">Case studies</h2>
+  {% include case-list.html %}
+</section>
 
-<p class="more"><a href="{{ '/artwork.html' | relative_url }}">All artwork &rarr;</a></p>
+<section class="home-section" aria-labelledby="home-art">
+  <div class="home-head">
+    <h2 id="home-art">Artwork</h2>
+    <p><a href="{{ '/artwork.html' | relative_url }}">See all artwork</a></p>
+  </div>
+  {% include gallery.html featured=true %}
+</section>
+
+<section class="hire">
+  <h2>I'm looking for my first full time design role.</h2>
+  <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+</section>

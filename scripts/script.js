@@ -5,7 +5,7 @@ const isDarkTheme = () => document.documentElement.dataset.theme === "dark";
 
 function updateThemeControl() {
   const isDark = isDarkTheme();
-  if (themeColor) themeColor.content = isDark ? "#121211" : "#f7f6f2";
+  if (themeColor) themeColor.content = isDark ? "#17181c" : "#ffffff";
   if (!themeToggle) return;
   themeToggle.setAttribute("aria-pressed", String(isDark));
   themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
@@ -44,7 +44,7 @@ if (box && typeof box.showModal === "function") {
       const thumb = link.querySelector("img");
       img.src = link.href;
       img.alt = thumb.alt;
-      caption.textContent = `${link.dataset.title} — ${link.dataset.category}`;
+      caption.textContent = `${link.dataset.title}, ${link.dataset.category}`;
       box.showModal();
     });
   });

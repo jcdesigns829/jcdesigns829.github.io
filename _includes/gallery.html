@@ -4,9 +4,9 @@
 <ul class="gallery">
   {% for piece in pieces %}
   {% assign src = '/images/work/' | append: piece.image | relative_url %}
-  <li class="piece">
+  <li class="piece" style="--r: {{ piece.w | times: 1.0 | divided_by: piece.h }}">
     <a href="{{ src }}" class="piece-link" data-title="{{ piece.title }}" data-category="{{ piece.section }}">
-      <img src="{{ src }}" alt="{{ piece.alt }}" loading="lazy">
+      <img src="{{ src }}" alt="{{ piece.alt }}" width="{{ piece.w }}" height="{{ piece.h }}" loading="lazy">
     </a>
     <p class="piece-meta"><span class="piece-title">{{ piece.title }}</span> <span class="piece-cat">{{ piece.section }}</span></p>
   </li>

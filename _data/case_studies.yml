@@ -1,10 +1,25 @@
-# Projects on the Case Studies page, in display order.
+# Projects on the Case Studies page and the home page, in display order.
+# bg / fg / text: panel color, title color, body color. fit: contain keeps the whole image visible on white.
 - name: DAYBREAK
   page: /daybreak/
   cover: /daybreak/img/bags.png
-  label: Brand case study
+  alt: "Three DAYBREAK coffee bags in yellow, cream and navy."
+  w: 1600
+  h: 1022
+  label: Fictional brand brief
+  summary: An everyday coffee brand for students and young professionals. Logo, color, pattern, packaging and campaign.
+  bg: "#2E318D"
+  fg: "#FDF251"
+  text: "#F5F0E6"
 - name: JC Designs
   page: /jcdesignsbrand.html
   cover: /images/work/jc-designs-logo.jpg
-  label: Personal branding
+  alt: "JC Designs logo, a diamond of blue, teal, red and orange bands."
+  w: 1200
+  h: 1200
+  label: My own studio brand
+  summary: The logo for my design studio, where each of the four colors stands for a part of who I am.
   fit: contain
+  bg: "#5FB3F9"
+  fg: "#141414"
+  text: "#141414"
