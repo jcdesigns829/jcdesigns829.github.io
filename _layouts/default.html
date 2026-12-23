@@ -13,7 +13,6 @@
   {% seo %}
   <link rel="icon" type="image/png" href="{{ '/images/favicon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
-  <link rel="preload" as="font" type="font/woff2" href="{{ '/fonts/archivo.woff2' | relative_url }}" crossorigin>
   {% if page.extra_font %}<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={{ page.extra_font }}&display=swap">{% endif %}
   <link rel="stylesheet" href="{{ '/css/styles.css' | relative_url }}?v={{ site.time | date: '%s' }}">
